@@ -1,0 +1,6 @@
+{
+  "name": "Micro Racer 13K",
+  "description": "A lightweight, procedurally generated top-down racing game under 13KB. Drive and drift anywhere in an infinite world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
